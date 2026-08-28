@@ -60,7 +60,7 @@
 					<dependency>
 						<groupId>org.mariadb.jdbc</groupId>
 						<artifactId>mariadb-java-client</artifactId>
-						<version>2.5.2</version>
+						<version>2.7.14</version>
 					</dependency>
 					<!-- 独自プラグイン(自プロジェクト)を依存関係に追加 -->
 					<!-- 注意)リポジトリに登録されているとそちらが優先されるので -->
